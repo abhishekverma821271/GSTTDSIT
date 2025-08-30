@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Tax & Accounting | Expert Financial Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a202c;
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #2563eb, #1e40af);
+        }
+        .contact-form-message {
+            display: none;
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header Navigation -->
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">
+                Nexus<span class="text-blue-600">Tax</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="text-gray-600 hover:text-blue-600 transition duration-300">Home</a>
+                <a href="#services" class="text-gray-600 hover:text-blue-600 transition duration-300">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition duration-300">About Us</a>
+                <a href="#blog" class="text-gray-600 hover:text-blue-600 transition duration-300">Blog</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-300">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-2">
+            <a href="#home" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Home</a>
+            <a href="#services" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Services</a>
+            <a href="#about" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">About Us</a>
+            <a href="#blog" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Blog</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="py-20 lg:py-32 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 fade-in-up">
+                Navigate Your Finances with <br><span class="text-gradient">Confidence & Clarity</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-8 fade-in-up" style="animation-delay: 0.2s;">
+                We provide expert accounting, bookkeeping, and tax services to empower businesses and individuals to achieve financial success.
+            </p>
+            <a href="#contact" class="inline-block bg-blue-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition duration-300 ease-in-out transform hover:scale-105 fade-in-up" style="animation-delay: 0.4s;">
+                Get a Free Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 lg:py-32 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Our Comprehensive Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto fade-in-up" style="animation-delay: 0.2s;">
+                    From routine bookkeeping to strategic tax planning, our solutions are designed to meet your unique financial needs.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Bookkeeping -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-lg fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8a6 6 0 00-6 6v2a6 6 0 006 6h4a6 6 0 006-6v-2a6 6 0 00-6-6h-4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Bookkeeping & Financial Statements</h3>
+                    <p class="text-gray-600">
+                        Accurate and timely financial records are the backbone of any successful business. We handle daily transaction recording, bank reconciliation, and detailed financial reporting so you can focus on growth.
+                    </p>
+                </div>
+                <!-- Service 2: Tax Services -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-lg fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Tax Preparation & Planning</h3>
+                    <p class="text-gray-600">
+                        We assist individuals and businesses with proper tax return filing, managing deductions, and ensuring compliance with the latest regulations to maximize savings and avoid penalties.
+                    </p>
+                </div>
+                <!-- Service 3: Payroll Management -->
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-lg fade-in-up" style="animation-delay: 0.5s;">
+                    <div class="text-blue-600 text-4xl mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9v2.5a.5.5 0 001 0V9a.5.5 0 011 0v2.5a.5.5 0 001 0V9a.5.5 0 011 0v2.5a.5.5 0 001 0V9a.5.5 0 011 0v2.5a.5.5 0 001 0V9M12 12c-1.657 0-3 .895-3 2s1.343 2 3 2m0-4a6 6 0 00-6 6v2a6 6 0 006 6h4a6 6 0 006-6v-2a6 6 0 00-6-6h-4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Payroll & Compliance</h3>
+                    <p class="text-gray-600">
+                        Simplify the complexities of payroll management. We ensure timely and accurate payments, manage tax withholdings, and maintain compliance with all labor laws.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 lg:py-32 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="lg:flex lg:items-center lg:space-x-12">
+                <div class="lg:w-1/2 mb-8 lg:mb-0 fade-in-up">
+                    <img src="https://placehold.co/600x400/2563eb/ffffff?text=Professional+Team" alt="Professional team working together" class="rounded-3xl shadow-xl transform transition duration-500 hover:scale-105">
+                </div>
+                <div class="lg:w-1/2 fade-in-up" style="animation-delay: 0.2s;">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Your Trusted Financial Partner</h2>
+                    <p class="text-gray-600 mb-4">
+                        At Nexus Tax, we are more than just accountants; we are strategic partners in your financial journey. Our team of certified professionals is dedicated to providing personalized, high-quality services tailored to your specific goals.
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        We believe in transparent communication and building long-term relationships based on trust and integrity. Whether you are a startup, a growing business, or an individual, we are here to simplify your financial life and help you make informed decisions.
+                    </p>
+                    <a href="#services" class="text-blue-600 font-semibold hover:underline">
+                        Learn more about our approach &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 lg:py-32 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Insights & Articles</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto fade-in-up" style="animation-delay: 0.2s;">
+                    Stay updated with our latest financial insights, tax tips, and accounting news.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <article class="bg-gray-100 rounded-2xl shadow-lg overflow-hidden fade-in-up" style="animation-delay: 0.3s;">
+                    <img src="https://placehold.co/600x400/93c5fd/ffffff?text=Tax+Tips" alt="Tax tips illustration" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">5 Key Tax Deductions for Small Businesses</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Learn how to maximize your tax savings this year by identifying common deductions that many small business owners miss.
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+                <!-- Blog Post 2 -->
+                <article class="bg-gray-100 rounded-2xl shadow-lg overflow-hidden fade-in-up" style="animation-delay: 0.4s;">
+                    <img src="https://placehold.co/600x400/93c5fd/ffffff?text=Financial+Planning" alt="Financial planning illustration" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">The Importance of Cash Flow Management</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Understanding and optimizing your cash flow is crucial for business sustainability. We break down the essentials.
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+                <!-- Blog Post 3 -->
+                <article class="bg-gray-100 rounded-2xl shadow-lg overflow-hidden fade-in-up" style="animation-delay: 0.5s;">
+                    <img src="https://placehold.co/600x400/93c5fd/ffffff?text=Accounting+Software" alt="Accounting software illustration" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Choosing the Right Accounting Software for Your Startup</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Navigating the world of digital accounting can be tricky. This guide helps you choose the perfect tool for your new venture.
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline">Read more &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 lg:py-32 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Get in Touch</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto fade-in-up" style="animation-delay: 0.2s;">
+                    Ready to take control of your finances? Fill out the form below and we'll get back to you promptly.
+                </p>
+            </div>
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-lg fade-in-up" style="animation-delay: 0.3s;">
+                <form id="contact-form" action="#" method="POST">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="subject" class="block text-gray-700 font-semibold mb-2">Subject</label>
+                        <input type="text" id="subject" name="subject" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 font-semibold mb-2">Your Message</label>
+                        <textarea id="message" name="message" rows="5" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-blue-600 text-white font-semibold py-3 px-12 rounded-full shadow-lg hover:bg-blue-700 transition duration-300 ease-in-out transform hover:scale-105">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+                <div id="contact-success-message" class="contact-form-message text-center p-4 mt-6 bg-green-100 text-green-700 rounded-lg">
+                    Thank you for your message! We will get back to you shortly.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+                <div class="mb-4 md:mb-0">
+                    <h4 class="text-xl font-bold text-white mb-2">NexusTax</h4>
+                    <p class="text-sm">Expert financial solutions for a secure future.</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.254.148 5.688 2.576 5.836 5.832.058 1.265.069 1.645.069 4.849 0 3.204-.012 3.584-.069 4.849-.148 3.254-2.576 5.688-5.832 5.836-1.265.058-1.645.069-4.849.069-3.204 0-3.584-.012-4.849-.069-3.254-.148-5.688-2.576-5.832-5.836-.058-1.265-.069-1.645-.069-4.849 0-3.204.012-3.584.069-4.849.148-3.254 2.576-5.688 5.832-5.836 1.265-.058 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.979 6.974-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.974 6.979 1.28.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.974.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.668-.072-4.947-.196-4.354-2.617-6.78-6.974-6.979-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.414 0-6.162 2.748-6.162 6.162s2.748 6.162 6.162 6.162 6.162-2.748 6.162-6.162-2.748-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.442.646-1.442 1.442s.646 1.442 1.442 1.442 1.442-.646 1.442-1.442-.646-1.442-1.442-1.442z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M22.23 6.643c-.768.342-1.595.571-2.469.673.884-.532 1.564-1.378 1.888-2.387-1.12.666-2.365 1.15-3.696 1.41-1.057-1.122-2.56-1.821-4.256-1.821-3.226 0-5.834 2.607-5.834 5.835 0 .457.051.9.15 1.328-4.848-.244-9.15-2.56-12.028-6.088-.501.86-.786 1.85-.786 2.923 0 2.02 1.03 3.801 2.593 4.843-1.045-.032-2.029-.323-2.887-.796-.002.024-.002.049-.002.073 0 2.812 1.996 5.166 4.646 5.694-.486.132-.998.204-1.527.204-.374 0-.737-.035-1.093-.104.739 2.308 2.872 3.996 5.405 4.04-1.986 1.554-4.492 2.483-7.227 2.483-.47 0-.936-.027-1.391-.082 2.571 1.649 5.626 2.613 8.91 2.613 10.69 0 16.568-8.859 16.568-16.568 0-.253-.006-.506-.017-.758.96-.693 1.79-1.56 2.45-2.548z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20.26 3.738c.162-.647.243-1.309-.28-1.745-.523-.436-1.25-.39-1.85-.015-1.545.962-3.142 1.66-4.793 2.112-2.348.653-4.78.966-7.22.952-1.378-.01-2.753-.19-4.102-.55-1.35-.36-2.67-.89-3.957-1.61-.17-.098-.38-.158-.55-.18a.63.63 0 00-.736.31c-.34.62-.26 1.34.053 2.02.19.42-.032.905-.445 1.095-2.05 1.164-3.69 2.83-4.99 4.79-.88 1.336-1.54 2.81-1.98 4.34-.44 1.52-.7 3.09-.76 4.68-.06 1.59.13 3.19.56 4.77.21.78.7 1.45 1.25 2.05.55.6 1.16 1.15 1.83 1.61 1.25.86 2.62 1.55 4.02 2.05 1.41.5 2.85.8 4.3.89 1.45.09 2.9-.06 4.33-.42 1.45-.36 2.86-.96 4.19-1.8 1.34-.85 2.58-1.92 3.73-3.18 1.15-1.25 2.15-2.64 2.97-4.15.82-1.52 1.46-3.13 1.88-4.77.41-1.63.65-3.29.74-4.95.1-1.66-.02-3.32-.34-4.98-.32-1.66-.75-3.32-1.31-4.95z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <hr class="border-gray-700 mb-6">
+            <p class="text-sm">&copy; <span id="current-year"></span> Nexus Tax & Accounting. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.getElementById('mobile-menu').classList.add('hidden'); // Close menu on link click
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // Offset for fixed header
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Contact form submission
+        const contactForm = document.getElementById('contact-form');
+        const successMessage = document.getElementById('contact-success-message');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real application, you would handle form submission here
+            // e.g., send data to a server using fetch()
+            console.log('Form submitted. Simulating success...');
+            contactForm.reset();
+            successMessage.style.display = 'block';
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 5000);
+        });
+
+        // Intersection Observer for fade-in effect
+        const fadeInElements = document.querySelectorAll('.fade-in-up');
+        const observerOptions = {
+            root: null,
+            threshold: 0.2,
+            rootMargin: "0px"
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        fadeInElements.forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
